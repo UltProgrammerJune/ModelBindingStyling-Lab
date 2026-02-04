@@ -7,46 +7,46 @@
 <h1>Profile Page</h1>
 
 <div>
-    <h4>UserProfile</h4>
+    <h4>User Profile</h4>
     <hr />
     <dl class="row">
-        <dt class = "col-sm-2">
+        <dt class="col-sm-2 img-thumbnail">
             @Html.DisplayNameFor(model => model.UserProfileId)
         </dt>
-        <dd class = "col-sm-10">
+        <dd class="col-sm-10">
             @Model.UserProfileId
         </dd>
-        <dt class = "col-sm-2">
+        <dt class="col-sm-2">
             @Html.DisplayNameFor(model => model.FullName)
         </dt>
-        <dd class = "col-sm-10">
+        <dd class = "col-sm-10 bg-light">
             @Model.FullName
         </dd>
-        <dt class = "col-sm-2">
+        <dt class="col-sm-2 img-thumbnail">
             @Html.DisplayNameFor(model => model.Email)
         </dt>
         <dd class = "col-sm-10">
             @Model.Email
         </dd>
-        <dt class = "col-sm-2">
+        <dt class="col-sm-2">
             @Html.DisplayNameFor(model => model.PhoneNumber)
         </dt>
-        <dd class = "col-sm-10">
+        <dd class="col-sm-10 bg-light">
             @Model.PhoneNumber
         </dd>
-        <dt class = "col-sm-2">
+        <dt class="col-sm-2 img-thumbnail">
             @Html.DisplayNameFor(model => model.ImageUrl)
         </dt>
         <dd class = "col-sm-10">
             @Model.ImageUrl
         </dd>
-        <dt class = "col-sm-2">
+        <dt class="col-sm-2">
             @Html.DisplayNameFor(model => model.GitHubUrl)
         </dt>
-        <dd class = "col-sm-10">
+        <dd class="col-sm-10 bg-light">
             @Model.GitHubUrl
         </dd>
-        <dt>Skilled Languages</dt>
+        <dt class="text-secondary">Skilled Languages</dt>
         <dd>
             <ul>
                 @foreach(string languageSkill in Model.SkilledLanguages)

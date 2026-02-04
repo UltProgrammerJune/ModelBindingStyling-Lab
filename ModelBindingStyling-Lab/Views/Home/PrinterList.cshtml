@@ -4,24 +4,24 @@
     ViewData["Title"] = "Printer List";
 }
 
-<h1>PrinterList</h1>
+<h1>Printer List</h1>
 
 <table class="table">
     <thead>
         <tr>
-            <th>
+            <th class="img-thumbnail">
                 @Html.DisplayNameFor(model => model.SKU)
             </th>
-            <th>
+            <th class="img-thumbnail">
                 @Html.DisplayNameFor(model => model.Title)
             </th>
-            <th>
+            <th class ="img-thumbnail">
                 @Html.DisplayNameFor(model => model.Price)
             </th>
-            <th>
+            <th class="img-thumbnail">
                 @Html.DisplayNameFor(model => model.BuildVolume)
             </th>
-            <th>
+            <th class="img-thumbnail">
                 @Html.DisplayNameFor(model => model.PrinterImage)
             </th>
             <th></th>
@@ -30,19 +30,19 @@
     <tbody>
 @foreach (var item in Model) {
         <tr>
-            <td>
+                <td class="bg-light">
                 @Html.DisplayFor(modelItem => item.SKU)
             </td>
             <td>
                 @Html.DisplayFor(modelItem => item.Title)
             </td>
-            <td>
+                <td class="bg-light">
                 @Html.DisplayFor(modelItem => item.Price)
             </td>
             <td>
                 @Html.DisplayFor(modelItem => item.BuildVolume)
             </td>
-            <td>
+                <td class="bg-light">
                 @Html.DisplayFor(modelItem => item.PrinterImage)
             </td>
         </tr>
